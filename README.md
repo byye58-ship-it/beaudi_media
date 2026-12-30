@@ -7,5 +7,9 @@ Static mp4 hosting for Beaudi web pages via GitHub Pages.
 
 Public URLs: `https://byye58-ship-it.github.io/beaudi_media/<file>.mp4`
 
-Deployed by GitHub Actions (`.github/workflows/pages.yml`) on push to `main` or manual dispatch.
+Deployment: GitHub Pages (legacy branch build) serves the `gh-pages` branch root.
+The Pages site was enabled automatically when the `gh-pages` branch was first pushed
+(2026-12-30); pushing updated files to `gh-pages` republishes within ~1 minute.
+`main` holds the same files (default branch).
+
 These files are public media only — no personal, financial, or document files belong here.
